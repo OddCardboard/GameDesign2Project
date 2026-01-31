@@ -1,2 +1,3 @@
-2026/01/17-19:10:09.696 7540 Creating DB C:\Users\Hunter\OneDrive\Documents\Unreal Projects\MyProject2\Saved\webcache_6613\Default\Sync Data\LevelDB since it was missing.
-2026/01/17-19:10:09.713 7540 Reusing MANIFEST C:\Users\Hunter\OneDrive\Documents\Unreal Projects\MyProject2\Saved\webcache_6613\Default\Sync Data\LevelDB/MANIFEST-000001
+2026/01/25-15:58:14.972 8720 Reusing MANIFEST C:\Users\Hunter\OneDrive\Documents\Unreal Projects\MyProject2\Saved\webcache_6613\Default\Sync Data\LevelDB/MANIFEST-000001
+2026/01/25-15:58:14.975 8720 Recovering log #3
+2026/01/25-15:58:14.975 8720 Reusing old log C:\Users\Hunter\OneDrive\Documents\Unreal Projects\MyProject2\Saved\webcache_6613\Default\Sync Data\LevelDB/000003.log 

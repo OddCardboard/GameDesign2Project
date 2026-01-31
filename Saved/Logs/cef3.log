@@ -1,7 +1,8 @@
-[24216:24224:0118/185402.752:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
-[24216:23776:0118/185402.778:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
-[24216:24224:0118/185402.793:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
-[24216:24224:0118/185405.683:WARNING:external_registry_loader_win.cc(232)] Error observing HKLM: 5
-[22940:19828:0118/185407.702:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-2B6CEB0C0D418CBEF7DB1905011C2BE9 will be ignored
-[24216:24224:0118/185411.125:ERROR:device_event_log_impl.cc(196)] [18:54:11.118] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
-[24216:24224:0118/200040.810:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
+[36156:36160:0127/124247.628:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[36156:36160:0127/124247.640:ERROR:persistent_memory_allocator.cc(908)] Corruption detected in shared-memory segment.
+[36156:36260:0127/124247.666:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[36156:36160:0127/124247.682:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[36156:36160:0127/124250.159:WARNING:external_registry_loader_win.cc(232)] Error observing HKLM: 5
+[33984:34528:0127/124251.727:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-61613E417DC96B4DAEDF10A819ACFC99 will be ignored
+[36156:36160:0127/124256.729:ERROR:device_event_log_impl.cc(196)] [12:42:56.399] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[36156:36160:0127/125443.004:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
