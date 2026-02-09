@@ -1,8 +1,13 @@
-[36156:36160:0127/124247.628:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
-[36156:36160:0127/124247.640:ERROR:persistent_memory_allocator.cc(908)] Corruption detected in shared-memory segment.
-[36156:36260:0127/124247.666:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
-[36156:36160:0127/124247.682:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
-[36156:36160:0127/124250.159:WARNING:external_registry_loader_win.cc(232)] Error observing HKLM: 5
-[33984:34528:0127/124251.727:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-61613E417DC96B4DAEDF10A819ACFC99 will be ignored
-[36156:36160:0127/124256.729:ERROR:device_event_log_impl.cc(196)] [12:42:56.399] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
-[36156:36160:0127/125443.004:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
+[26540:6524:0208/191400.775:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[26540:26948:0208/191400.803:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[26540:6524:0208/191400.820:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[26540:6524:0208/191403.556:WARNING:external_registry_loader_win.cc(232)] Error observing HKLM: 5
+[25400:25384:0208/191405.199:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-8F31B604E1CE7157ACC3963513F6317F will be ignored
+[26540:22580:0208/191406.200:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,9]
+[26540:6524:0208/191406.263:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,9]
+[26540:6524:0208/191406.263:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,9]
+[26540:6524:0208/191406.263:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,9]
+[26540:6524:0208/191406.263:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,9]
+[26540:22580:0208/191406.266:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,9]
+[26540:6524:0208/191408.924:ERROR:device_event_log_impl.cc(196)] [19:14:08.921] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[26540:6524:0208/191737.830:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.

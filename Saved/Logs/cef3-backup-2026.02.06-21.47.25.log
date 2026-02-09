@@ -1,0 +1,7 @@
+[23252:23256:0206/152124.639:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[23252:2720:0206/152124.665:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[23252:23256:0206/152124.679:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[23252:23256:0206/152127.812:WARNING:external_registry_loader_win.cc(232)] Error observing HKLM: 5
+[22076:16380:0206/152129.503:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-6B8688DD2520EF79D9D0DAE826208F4B will be ignored
+[23252:23256:0206/152134.277:ERROR:device_event_log_impl.cc(196)] [15:21:34.272] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[23252:23256:0206/154725.127:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.

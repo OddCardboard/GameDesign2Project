@@ -1,0 +1,22 @@
+[24404:24408:0206/103657.863:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[24404:8664:0206/103657.892:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[24404:24408:0206/103657.907:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[24404:24408:0206/103700.881:WARNING:external_registry_loader_win.cc(232)] Error observing HKLM: 5
+[7868:12112:0206/103702.787:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-EF710A53676D8AE29A7A69ED2E0DB3F7 will be ignored
+[24404:9008:0206/103703.582:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,9]
+[24404:24408:0206/103704.043:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,9]
+[24404:24408:0206/103704.043:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,9]
+[24404:24408:0206/103704.044:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,9]
+[24404:24408:0206/103704.044:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,9]
+[24404:9008:0206/103704.046:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,9]
+[24404:24408:0206/103704.538:ERROR:device_event_log_impl.cc(196)] [10:37:04.527] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[24404:9008:0206/103708.564:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[23452:9256:0206/103910.528:VERBOSE1:video_capture_oracle.cc(91)] Capture size auto-throttling is now enabled.
+[23452:9256:0206/103910.528:VERBOSE1:video_capture_oracle.cc(120)] Capture size auto-throttling is now disabled.
+[23452:9256:0206/103910.528:VERBOSE1:capture_resolution_chooser.cc(205)] Recomputed snapped frame sizes: 1x1
+[23452:9256:0206/103910.528:VERBOSE1:capture_resolution_chooser.cc(157)] Recomputed capture size from 640x360 to 1x1 (100% of ideal size)
+[8280:5828:0206/103910.528:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 6-413D5580CF2AE9453FF3C3D9C8B128B1 will be ignored
+[23452:17028:0206/103910.613:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+[23452:17028:0206/103910.613:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+[23452:9256:0206/103911.146:VERBOSE1:capture_resolution_chooser.cc(205)] Recomputed snapped frame sizes: 1x1
+[24404:24408:0206/105736.776:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
